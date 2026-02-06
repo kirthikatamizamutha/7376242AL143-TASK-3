@@ -1,0 +1,6 @@
+num = list(map(int, input().split()))
+minimum = min(num)
+maximum = max(num)
+average = sum(num) / len(num)
+stats = (minimum, maximum, average)
+print("Statistics (min, max, average):", stats)

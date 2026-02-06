@@ -1,0 +1,5 @@
+num=input("Enter a number: ")
+all_digits=set("0123456789")
+present=set(num)
+missing=sorted(all_digits - present)
+print("Missing digits:", missing)
